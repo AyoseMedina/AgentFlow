@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/AyoseMedina/AgentFlow/blob/main/README.es.md">Español</a> &nbsp; · &nbsp; <strong>English</strong></p>
+
 ![AgentFlow — illustrative week of 164 fictional requests, 140 resolved and 24 awaiting review](./overview.svg)
 
 # AgentFlow · Enterprise AI case study
