@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="615" viewBox="0 0 1080 615">
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0a1225"/><stop offset="1" stop-color="#16274b"/></linearGradient></defs>
+<rect width="1080" height="615" rx="25" fill="url(#bg)"/>
+<g font-family="Arial, sans-serif">
+<text x="44" y="52" font-size="18" fill="#53efd1" font-weight="700" text-anchor="start">AYOSE MEDINA    /    01    IA EMPRESARIAL</text>
+<text x="40" y="132" font-size="78" fill="white" font-weight="700" text-anchor="start">AgentFlow</text>
+<text x="44" y="174" font-size="27" fill="#c8d6ed" font-weight="400" text-anchor="start">Agentes de IA en procesos internos</text>
+<path d="M665 62 C785 -60 860 250 1030 57" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 72 C785 -36 860 228 1030 66" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 82 C785 -12 860 206 1030 75" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 92 C785 12 860 184 1030 84" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 102 C785 36 860 162 1030 93" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 112 C785 60 860 140 1030 102" stroke="#53efd1" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 122 C785 84 860 118 1030 111" stroke="#ac9bff" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 132 C785 108 860 96 1030 120" stroke="#ac9bff" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 142 C785 132 860 74 1030 129" stroke="#ac9bff" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 152 C785 156 860 52 1030 138" stroke="#ac9bff" stroke-width="2.5" opacity=".8" fill="none"/>
+<path d="M665 162 C785 180 860 30 1030 147" stroke="#ac9bff" stroke-width="2.5" opacity=".8" fill="none"/>
+<rect x="22" y="205" width="1036" height="388" rx="18" fill="#101b2f"/>
+<text x="49" y="248" font-size="26" fill="white" font-weight="700" text-anchor="start">Actividad semanal</text><text x="1028" y="247" font-size="17" fill="#ffce87" font-weight="700" text-anchor="end">EJEMPLO  /  DATOS FICTICIOS</text>
+<rect x="48" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="67" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">Solicitudes</text><text x="66" y="344" font-size="41" fill="white" font-weight="700" text-anchor="start">164</text>
+<rect x="381" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="400" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">Resueltas</text><text x="399" y="344" font-size="41" fill="#53efd1" font-weight="700" text-anchor="start">140</text>
+<rect x="714" y="268" width="313" height="94" rx="12" fill="#1e2d46"/><text x="733" y="298" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="start">Pendientes de revisión</text><text x="732" y="344" font-size="41" fill="#ac9bff" font-weight="700" text-anchor="start">24</text>
+<rect x="81" y="447" width="78" height="88" fill="#53efd1"/><rect x="81" y="439" width="78" height="8" fill="#ac9bff"/><text x="120" y="431" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">24</text><text x="120" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Lun</text>
+<rect x="221" y="423" width="78" height="112" fill="#53efd1"/><rect x="221" y="407" width="78" height="16" fill="#ac9bff"/><text x="260" y="399" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">32</text><text x="260" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Mar</text>
+<rect x="361" y="463" width="78" height="72" fill="#53efd1"/><rect x="361" y="447" width="78" height="16" fill="#ac9bff"/><text x="400" y="439" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">22</text><text x="400" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Mié</text>
+<rect x="501" y="427" width="78" height="108" fill="#53efd1"/><rect x="501" y="415" width="78" height="12" fill="#ac9bff"/><text x="540" y="407" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">30</text><text x="540" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Jue</text>
+<rect x="641" y="439" width="78" height="96" fill="#53efd1"/><rect x="641" y="407" width="78" height="32" fill="#ac9bff"/><text x="680" y="399" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">32</text><text x="680" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Vie</text>
+<rect x="781" y="487" width="78" height="48" fill="#53efd1"/><rect x="781" y="479" width="78" height="8" fill="#ac9bff"/><text x="820" y="471" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">14</text><text x="820" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Sáb</text>
+<rect x="921" y="499" width="78" height="36" fill="#53efd1"/><rect x="921" y="495" width="78" height="4" fill="#ac9bff"/><text x="960" y="487" font-size="18" fill="#dae5ff" font-weight="600" text-anchor="middle">10</text><text x="960" y="567" font-size="20" fill="#d6e2fc" font-weight="400" text-anchor="middle">Dom</text>
+</g></svg>
